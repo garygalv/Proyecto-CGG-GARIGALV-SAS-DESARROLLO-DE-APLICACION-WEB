@@ -1,47 +1,70 @@
-/* Hoja de estilos - CGG Garigalv SAS (Paleta Océano / Celeste) */
-
+/* Fondo general y tipografía */
 body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #e0f7fa 0%, #bae6fd 100%);
-    color: #0c4a6e;
-    text-align: center;
-    padding: 30px;
-    margin: 0;
-    min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e8f4fa;
+  color: #102a43;
 }
 
-h1 {
-    color: #0369a1;
-    font-size: 2.5em;
-    margin-bottom: 10px;
+/* Barra de navegación y encabezado con fondo azul océano oscuro */
+.navbar,
+header {
+  background: linear-gradient(135deg, #003366, #006699) !important;
+  color: #ffffff !important;
 }
 
-h2 {
-    color: #0284c7;
-    font-size: 1.4em;
-    margin-top: 0;
+.navbar a,
+.navbar-brand,
+header h1,
+header p,
+header .lead {
+  color: #ffffff !important;
 }
 
-h3 {
-    color: #0ea5e9;
-    font-weight: normal;
-    margin-bottom: 25px;
+/* Cuadro de descripción dentro del header */
+header .bg-white,
+header .bg-light,
+header blockquote,
+header .hero-box {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  color: #003366 !important;
+  border-left: 5px solid #00a8e8;
+  border-radius: 8px;
 }
 
-p {
-    max-width: 700px;
-    margin: 20px auto;
-    line-height: 1.6;
-    background-color: rgba(255, 255, 255, 0.7);
-    padding: 15px 25px;
-    border-radius: 10px;
-    border-left: 5px solid #0284c7;
+header .bg-white *,
+header .bg-light *,
+header blockquote * {
+  color: #003366 !important;
 }
 
-img {
-    margin: 12px;
-    border-radius: 10px;
-    border: 3px solid #38bdf8;
-    box-shadow: 0 6px 15px rgba(2, 132, 199, 0.25);
+/* Botones visibles */
+.btn-primary,
+.btn-info {
+  background-color: #005b96 !important;
+  border-color: #005b96 !important;
+  color: #ffffff !important;
+}
+
+.btn-outline-light {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+  background-color: rgba(0, 51, 102, 0.4) !important;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff !important;
+  color: #003366 !important;
+}
+
+/* Tarjetas */
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 51, 102, 0.12);
+}
+
+footer {
+  background-color: #00264d !important;
+  color: #ffffff !important;
 }
 
