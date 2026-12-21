@@ -2,39 +2,45 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #e8f4fa;
-  color: #102a43;
+  color: #000000;
 }
 
-/* Barra de navegación y encabezado con fondo azul océano oscuro */
-.navbar,
-header {
+/* Barra de navegación azul océano oscuro con letras blancas */
+.navbar {
   background: linear-gradient(135deg, #003366, #006699) !important;
-  color: #ffffff !important;
 }
 
 .navbar a,
 .navbar-brand,
-header h1,
-header p,
-header .lead {
+.navbar .nav-link {
   color: #ffffff !important;
 }
 
-/* Cuadro de descripción dentro del header */
-header .bg-white,
-header .bg-light,
-header blockquote,
-header .hero-box {
-  background-color: rgba(255, 255, 255, 0.95) !important;
-  color: #003366 !important;
-  border-left: 5px solid #00a8e8;
-  border-radius: 8px;
+/* Encabezado principal con fondo claro y LETRAS NEGRAS */
+header {
+  background-color: #e8f4fa !important;
+  color: #000000 !important;
 }
 
-header .bg-white *,
-header .bg-light *,
-header blockquote * {
-  color: #003366 !important;
+header h1,
+header h2,
+header h3,
+header p,
+header .lead,
+header span,
+header div {
+  color: #000000 !important;
+}
+
+/* Cuadro de descripción dentro del header */
+header .hero-box,
+header .bg-white,
+header .bg-light,
+header blockquote {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-left: 5px solid #005b96;
+  border-radius: 8px;
 }
 
 /* Botones visibles */
@@ -46,14 +52,14 @@ header blockquote * {
 }
 
 .btn-outline-light {
-  color: #ffffff !important;
-  border-color: #ffffff !important;
-  background-color: rgba(0, 51, 102, 0.4) !important;
+  color: #000000 !important;
+  border-color: #003366 !important;
+  background-color: #ffffff !important;
 }
 
 .btn-outline-light:hover {
-  background-color: #ffffff !important;
-  color: #003366 !important;
+  background-color: #003366 !important;
+  color: #ffffff !important;
 }
 
 /* Tarjetas */
@@ -61,10 +67,11 @@ header blockquote * {
   border: none;
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 51, 102, 0.12);
+  color: #000000 !important;
 }
 
+/* Pie de página */
 footer {
   background-color: #00264d !important;
   color: #ffffff !important;
 }
-
