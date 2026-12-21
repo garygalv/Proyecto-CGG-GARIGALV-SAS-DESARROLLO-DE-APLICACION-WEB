@@ -1,0 +1,47 @@
+/* Hoja de estilos - CGG Garigalv SAS (Paleta Océano / Celeste) */
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa 0%, #bae6fd 100%);
+    color: #0c4a6e;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #0369a1;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #0284c7;
+    font-size: 1.4em;
+    margin-top: 0;
+}
+
+h3 {
+    color: #0ea5e9;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 15px 25px;
+    border-radius: 10px;
+    border-left: 5px solid #0284c7;
+}
+
+img {
+    margin: 12px;
+    border-radius: 10px;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 6px 15px rgba(2, 132, 199, 0.25);
+}
+
