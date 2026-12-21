@@ -75,3 +75,10 @@ footer {
   background-color: #00264d !important;
   color: #ffffff !important;
 }
+/* Forzar texto azul oscuro/negro dentro del cuadro blanco */
+header .hero-box,
+header .hero-box p {
+  background-color: #ffffff !important;
+  color: #003366 !important;
+}
+
